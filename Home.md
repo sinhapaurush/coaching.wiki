@@ -1,4 +1,10 @@
+
+
+This is an open-source coaching student management project for Coaching And Institutes. Any institution can use this to manage their fee and admission record.
+
+
 HOW TO SET UP THIS IN YOUR INSTITUTION?
+
 1. D0WNLOAD XAMPP/WAMPP (XAMPP IS RECOMMENDED).
 2. INSTALL XAMPP.
 3. OPEN HTDOCS FOLDER OF XAMPP, IT DEPENDS ON WHERE YOU INSTALLED XAMPP, FOR EXAMPLE
@@ -38,9 +44,7 @@ HOW TO SET UP THIS IN YOUR INSTITUTION?
 23. YOU CAN ALSO ACCESS THIS APP IN OTHER DEVICE IN SAME WIFI NETWORK. 
     FOR THIS, PRESS [WIN + R] > cmd > ENTER : ipconfig
     THE VALUE OF ipv4 Address can be used to access the Web app in other NETWORK LIKE MULTIPLE LAPTOPS/COMPUTER/PHONE ETC.
-    
-About
-This is an open-source coaching student management project for Coaching And Institutes. Any institution can use this to manage their fee and admission record.
+   
 
 Topics
 Resources
